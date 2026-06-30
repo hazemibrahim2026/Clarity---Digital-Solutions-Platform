@@ -1,0 +1,2573 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clarity - Digital Solutions Platform</title>
+    <link
+      rel="icon"
+      href="./images/clarity-seven-drab.vercel.app_chrome_64.png"
+    />
+    <link rel="stylesheet" href="./CSS/all.min.css" />
+    <link rel="stylesheet" href="./CSS/bootstrap.min.css" />
+    <link rel="stylesheet" href="./CSS/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./CSS/media.css" />
+  </head>
+  <body>
+    <!-- Start of Header Navigation -->
+    <header id="header" class="position-fixed top-0 start-0 end-0 z-3">
+      <div class="container mx-auto px-2">
+        <nav
+          class="navbar navbar-expand-xl flex align-items-center justify-content-between py-3"
+        >
+          <div class="container-fluid px-0">
+            <div class="logo d-flex align-items-center">
+              <div
+                class="icon-bg d-flex align-items-center justify-content-center"
+              >
+                <i class="fa-solid fa-cube text-white"></i>
+              </div>
+              <span class="navbar-brand mb-0 h1 fs-4 fw-bold">Clarity</span>
+            </div>
+            <button
+              class="navbar-toggler border-0"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#navbarNavDropdown"
+              aria-controls="navbarNavDropdown"
+              aria-expanded="false"
+              aria-label="Toggle navigation"
+            >
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <div
+              class="collapse demo navbar-collapse align-items-center justify-content-between"
+              id="navbarNavDropdown"
+            >
+              <ul class="navbar-nav gap-3">
+                <li class="nav-item">
+                  <a class="nav-link fw-medium" aria-current="page" href="#hero"
+                    >Home</a
+                  >
+                </li>
+                <li
+                  class="nav-item dropdown d-flex align-items-center position-static"
+                >
+                  <a
+                    class="nav-link dropdown-toggle fw-medium"
+                    href="#services"
+                    role="button"
+                    data-bs-toggle="dropdown"
+                    aria-expanded="false"
+                    >Services</a
+                  >
+                  <!-- Custom Megamenu Container -->
+                  <div
+                    class="dropdown-menu clarity-megamenu p-4 border-0 shadow-lg"
+                  >
+                    <div class="container-fluid px-0">
+                      <div class="row g-4">
+                        <!-- 3 Columns of Links + 1 Action Box -->
+                        <div class="col-4">
+                          <h3 class="fw-bold text-uppercase mb-3">
+                            Development
+                          </h3>
+                          <div class="d-flex flex-column gap-2">
+                            <a
+                              class="d-flex align-items-start rounded-3"
+                              href="#"
+                            ><div class="icon-bg rounded-3 d-flex align-items-center justify-content-center">
+                              <i class="fa-solid fa-code"></i>
+                            </div>
+                            <div>
+                              <div class="title fw-semibold ">Web Development</div>
+                              <div class="description">Custom web applications & websites</div>
+                            </div>
+                            </a>
+                            <a
+                              class="d-flex align-items-start rounded-3"
+                              href="#"
+                            ><div class="icon-bg rounded-3 d-flex align-items-center justify-content-center">
+                              <i class="fa-solid fa-mobile"></i>
+                            </div>
+                            <div>
+                              <div class="title fw-semibold ">Mobile Apps</div>
+                              <div class="description">iOS & Android native apps</div>
+                            </div>
+                            </a>
+                            <a
+                              class="d-flex align-items-start rounded-3"
+                              href="#"
+                            ><div class="icon-bg rounded-3 d-flex align-items-center justify-content-center">
+                              <i class="fa-solid fa-palette"></i>
+                            </div>
+                            <div>
+                              <div class="title fw-semibold ">UI/UX Design</div>
+                              <div class="description">User-centered design solutions</div>
+                            </div>
+                            </a>
+                            
+                          </div>
+                        </div>
+                        <div class="col-4">
+                          <h3 class="fw-bold text-uppercase mb-3">
+                            Infrastructure & AI
+                          </h3>
+                          <div class="d-flex flex-column gap-2">
+                            <a
+                              class="d-flex align-items-start rounded-3"
+                              href="#"
+                            ><div class="icon-bg rounded-3 d-flex align-items-center justify-content-center">
+                              <i class="fa-solid fa-cloud"></i>
+                            </div>
+                            <div>
+                              <div class="title fw-semibold ">Cloud Solutions</div>
+                              <div class="description">Scalable cloud infrastructure</div>
+                            </div>
+                            </a>
+                            <a
+                              class="d-flex align-items-start rounded-3"
+                              href="#"
+                            ><div class="icon-bg rounded-3 d-flex align-items-center justify-content-center">
+                              <i class="fa-solid fa-brain"></i>
+                            </div>
+                            <div>
+                              <div class="title fw-semibold ">AI & Machine Learning</div>
+                              <div class="description">Intelligent automation solutions</div>
+                            </div>
+                            </a>
+                            <a
+                              class="d-flex align-items-start rounded-3"
+                              href="#"
+                            ><div class="icon-bg rounded-3 d-flex align-items-center justify-content-center">
+                              <i class="fa-solid fa-database"></i>
+                            </div>
+                            <div>
+                              <div class="title fw-semibold ">Data Solutions</div>
+                              <div class="description">Database & analytics platforms</div>
+                            </div>
+                            </a>                            
+                          </div>
+                        </div>       
+                        <div class="col-4">
+                          <h3 class="fw-bold text-uppercase mb-3">
+                            Marketing
+                          </h3>
+                          <div class="d-flex flex-column gap-2">
+                            <a
+                              class="d-flex align-items-start rounded-3"
+                              href="#"
+                            ><div class="icon-bg rounded-3 d-flex align-items-center justify-content-center">
+                              <i class="fa-solid fa-chart-line"></i>
+                            </div>
+                            <div>
+                              <div class="title fw-semibold ">Digital Marketing</div>
+                              <div class="description">SEO, SEM & social media</div>
+                            </div>
+                            </a>
+                            <a
+                              class="d-flex align-items-start rounded-3"
+                              href="#"
+                            ><div class="icon-bg rounded-3 d-flex align-items-center justify-content-center">
+                              <i class="fa-solid fa-bullhorn"></i>
+                            </div>
+                            <div>
+                              <div class="title fw-semibold ">Content Strategy</div>
+                              <div class="description">Engaging content creation</div>
+                            </div>
+                            </a>
+                            <div class="need-help p-3">
+                              <h4 class="fw-bold mb-2">Need help choosing?</h4>
+                              <p>Talk to our experts to find the perfect solution for your business.</p>
+                              <a href="#contact" class="demo d-inline-flex align-items-start fw-semibold">Contact us<i class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link fw-medium" href="#technology">Technology</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link fw-medium" href="#testimonials">Testimonials</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link fw-medium" href="#faq">FAQ</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link fw-medium" href="#contact">Contact</a>
+                </li>
+              </ul>
+              <div class="buttons d-flex flex-xl-row flex-sm-column align-items-center justify-content-lg-end column-gap-3 w-100">
+                <button class="sign px-3 py-2 fw-medium border-0 fs-6">Sign In</button>
+                <button class="get fw-medium text-white border-0 fs-6">Get Started</button>
+              </div>
+            </div>
+            
+          </div>
+        </nav>
+      </div>
+    </header>
+    <!-- End of Header Navigation -->
+
+    <!-- Start of Hero Section -->
+    <section
+      id="hero"
+      class="d-flex justify-content-center align-items-center overflow-hidden"
+    >
+      <div class="container mx-auto px-4 w-100">
+        <div class="row align-items-center justify-content-between">
+          <div class="first col-lg-6 pb-lg-0">
+            <div class="text gap-4">
+              <span
+                class="badge rounded-pill d-inline-flex align-items-center gap-2 px-3 py-2 fw-medium"
+                ><i class="fa-solid fa-rocket"></i>Transforming Digital
+                Experiences</span
+              >
+              <h1>
+                <span class="one">Digital Solutions</span><br /><span
+                  class="two"
+                  >That Drive</span
+                ><br />
+                <span class="three">Growth</span>
+              </h1>
+              <p>
+                We craft innovative digital experiences that transform
+                businesses and accelerate growth. From cutting-edge web
+                applications to mobile solutions, we deliver technology that
+                makes a difference.
+              </p>
+            </div>
+            <div class="buttons d-flex flex-column flex-sm-row gap-3 mb-4">
+              <button
+                class="start text-white px-4 py-3 rounded-pill fw-semibold border-0"
+              >
+                Start Your Project<i class="fa-solid fa-arrow-right ms-2"></i>
+              </button>
+              <button class="watch rounded-pill px-4 py-3 fw-semibold">
+                <i class="fa-solid fa-play me-2"></i>Watch Demo
+              </button>
+            </div>
+            <div class="stats-container d-flex align-items-center">
+              <div class="text-center">
+                <div class="one fw-bold">500+</div>
+                <div class="two">Projects Delivered</div>
+              </div>
+              <div class="text-center">
+                <div class="one fw-bold">98%</div>
+                <div class="two">Client Satisfaction</div>
+              </div>
+              <div class="text-center">
+                <div class="one fw-bold">24/7</div>
+                <div class="two">Support</div>
+              </div>
+            </div>
+          </div>
+          <div class="second col-lg-5 position-relative">
+            <div
+              class="demo position-absolute top-0 start-0 end-0 bottom-0 rounded-5"
+            ></div>
+            <div class="demo2 position-relative bg-white rounded-5">
+              <img
+                src="./images/hero-img-sGwnWbTh.png"
+                class="w-100 h-auto rounded-4"
+                alt="modern digital workspace with multiple screens showing web development, mobile apps, and analytics dashboards, professional tech environment"
+              />
+            </div>
+            <div
+              class="badge1 position-absolute rounded-4 d-flex align-items-center justify-content-center"
+            >
+              <i class="fa-solid fa-code text-white"></i>
+            </div>
+            <div
+              class="badge2 position-absolute rounded-4 d-flex align-items-center justify-content-center"
+            >
+              <i class="fa-solid fa-mobile text-white"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- End of Hero Section -->
+    <!-- Start of Services Overview Section -->
+    <section id="services" class="bg-white">
+      <div class="container-one mx-auto px-4">
+        <div class="headline text-center">
+          <span
+            class="badge rounded-pill d-inline-flex align-items-center gap-2 px-3 py-2 fw-medium"
+            ><i class="fa-solid fa-gears"></i>Our Services</span
+          >
+          <h2 class="mb-4">
+            <span class="one">Comprehensive</span>
+            <span class="two">Digital Solutions</span>
+          </h2>
+          <p class="mx-auto">
+            From concept to deployment, we provide end-to-end digital services
+            that transform your business and engage your customers.
+          </p>
+        </div>
+        <div class="container">
+          <div class="row g-4">
+            <div class="col-lg-4 col-md-6">
+              <div class="card w-100 h-100 bg-white rounded-4">
+                <div class="card-body">
+                  <div
+                    class="icon-bg icon-bg1 rounded-4 d-flex align-items-center justify-content-center mb-4"
+                  >
+                    <i class="fa-solid fa-code text-white"></i>
+                  </div>
+                  <h3 class="card-subtitle mb-3 fw-bold">Web Development</h3>
+                  <p class="card-text mb-4">
+                    Custom web applications built with cutting-edge
+                    technologies. Responsive, scalable, and optimized for
+                    performance.
+                  </p>
+                  <ul>
+                    <li class="d-flex align-items-center">
+                      <i class="fa-solid fa-check me-2"></i>React & Next.js
+                      Development
+                    </li>
+                    <li class="d-flex align-items-center">
+                      <i class="fa-solid fa-check me-2"></i>E-commerce Solutions
+                    </li>
+                    <li class="d-flex align-items-center">
+                      <i class="fa-solid fa-check me-2"></i>Progressive Web Apps
+                    </li>
+                  </ul>
+                  <a
+                    href="#"
+                    class="demo card-link d-inline-flex align-items-center fw-semibold"
+                    >Learn More<i class="fa-solid fa-arrow-right ms-2"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+              <div class="card w-100 h-100 bg-white rounded-4">
+                <div class="card-body">
+                  <div
+                    class="icon-bg icon-bg2 rounded-4 d-flex align-items-center justify-content-center mb-4"
+                  >
+                    <i class="fa-solid fa-mobile text-white fs-4"></i>
+                  </div>
+                  <h3 class="card-subtitle mb-3 fw-bold">
+                    Mobile Applications
+                  </h3>
+                  <p class="card-text mb-4">
+                    Native and cross-platform mobile apps that deliver
+                    exceptional user experiences across all devices.
+                  </p>
+                  <ul>
+                    <li class="d-flex align-items-center">
+                      <i class="fa-solid fa-check me-2"></i>iOS & Android
+                      Development
+                    </li>
+                    <li class="d-flex align-items-center">
+                      <i class="fa-solid fa-check me-2"></i>React Native &
+                      Flutter
+                    </li>
+                    <li class="d-flex align-items-center">
+                      <i class="fa-solid fa-check me-2"></i>App Store
+                      Optimization
+                    </li>
+                  </ul>
+                  <a
+                    href="#"
+                    class="demo card-link d-inline-flex align-items-center fw-semibold"
+                    >Learn More<i class="fa-solid fa-arrow-right ms-2"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+              <div class="card w-100 h-100 bg-white rounded-4">
+                <div class="card-body">
+                  <div
+                    class="icon-bg icon-bg3 rounded-4 d-flex align-items-center justify-content-center mb-4"
+                  >
+                    <i class="fa-solid fa-cloud text-white fs-4"></i>
+                  </div>
+                  <h3 class="card-subtitle mb-3 fw-bold">Cloud Solutions</h3>
+                  <p class="card-text mb-4">
+                    Scalable cloud infrastructure and services that grow with
+                    your business needs and ensure maximum uptime.
+                  </p>
+                  <ul>
+                    <li class="d-flex align-items-center">
+                      <i class="fa-solid fa-check me-2"></i>AWS & Azure
+                      Integration
+                    </li>
+                    <li class="d-flex align-items-center">
+                      <i class="fa-solid fa-check me-2"></i>DevOps & CI/CD
+                    </li>
+                    <li class="d-flex align-items-center">
+                      <i class="fa-solid fa-check me-2"></i>Microservices
+                      Architecture
+                    </li>
+                  </ul>
+                  <a
+                    href="#"
+                    class="demo card-link d-inline-flex align-items-center fw-semibold"
+                    >Learn More<i class="fa-solid fa-arrow-right ms-2"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+              <div class="card w-100 h-100 bg-white rounded-4">
+                <div class="card-body">
+                  <div
+                    class="icon-bg icon-bg4 rounded-4 d-flex align-items-center justify-content-center mb-4"
+                  >
+                    <i class="fa-solid fa-brain text-white fs-4"></i>
+                  </div>
+                  <h3 class="card-subtitle mb-3 fw-bold">
+                    AI & Machine Learning
+                  </h3>
+                  <p class="card-text mb-4">
+                    Intelligent solutions powered by artificial intelligence and
+                    machine learning to automate and optimize processes.
+                  </p>
+                  <ul>
+                    <li class="d-flex align-items-center">
+                      <i class="fa-solid fa-check me-2"></i>Predictive Analytics
+                    </li>
+                    <li class="d-flex align-items-center">
+                      <i class="fa-solid fa-check me-2"></i>Natural Language
+                      Processing
+                    </li>
+                    <li class="d-flex align-items-center">
+                      <i class="fa-solid fa-check me-2"></i>Computer Vision
+                    </li>
+                  </ul>
+                  <a
+                    href="#"
+                    class="demo card-link d-inline-flex align-items-center fw-semibold"
+                    >Learn More<i class="fa-solid fa-arrow-right ms-2"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+              <div class="card w-100 h-100 bg-white rounded-4">
+                <div class="card-body">
+                  <div
+                    class="icon-bg icon-bg5 rounded-4 d-flex align-items-center justify-content-center mb-4"
+                  >
+                    <i class="fa-solid fa-chart-line text-white fs-4"></i>
+                  </div>
+                  <h3 class="card-subtitle mb-3 fw-bold">Digital Marketing</h3>
+                  <p class="card-text mb-4">
+                    Data-driven marketing strategies that increase brand
+                    visibility and drive customer engagement across all
+                    channels.
+                  </p>
+                  <ul>
+                    <li class="d-flex align-items-center">
+                      <i class="fa-solid fa-check me-2"></i>SEO & SEM
+                      Optimization
+                    </li>
+                    <li class="d-flex align-items-center">
+                      <i class="fa-solid fa-check me-2"></i>Social Media
+                      Management
+                    </li>
+                    <li class="d-flex align-items-center">
+                      <i class="fa-solid fa-check me-2"></i>Content Strategy
+                    </li>
+                  </ul>
+                  <a
+                    href="#"
+                    class="demo card-link d-inline-flex align-items-center fw-semibold"
+                    >Learn More<i class="fa-solid fa-arrow-right ms-2"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+              <div class="card w-100 h-100 bg-white rounded-4">
+                <div class="card-body">
+                  <div
+                    class="icon-bg icon-bg6 rounded-4 d-flex align-items-center justify-content-center mb-4"
+                  >
+                    <i class="fa-solid fa-palette text-white fs-4"></i>
+                  </div>
+                  <h3 class="card-subtitle mb-3 fw-bold">UI/UX Design</h3>
+                  <p class="card-text mb-4">
+                    User-centered design that creates intuitive, beautiful, and
+                    accessible digital experiences that users love.
+                  </p>
+                  <ul>
+                    <li class="d-flex align-items-center">
+                      <i class="fa-solid fa-check me-2"></i>User Research &
+                      Testing
+                    </li>
+                    <li class="d-flex align-items-center">
+                      <i class="fa-solid fa-check me-2"></i>Wireframing &
+                      Prototyping
+                    </li>
+                    <li class="d-flex align-items-center">
+                      <i class="fa-solid fa-check me-2"></i>Design Systems
+                    </li>
+                  </ul>
+                  <a
+                    href="#"
+                    class="demo card-link d-inline-flex align-items-center fw-semibold"
+                    >Learn More<i class="fa-solid fa-arrow-right ms-2"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- End of Services Overview Section -->
+    <!-- Start of Technology Section -->
+    <section id="technology" class="bg-white">
+      <div class="container mx-auto px-4">
+        <div class="headline text-center">
+          <span
+            class="badge rounded-pill d-inline-flex align-items-center gap-2 px-3 py-2 fw-medium"
+            ><i class="fa-solid fa-gear"></i>Technology Stack</span
+          >
+          <h2 class="mb-4">
+            <span class="one">Cutting-Edge</span>
+            <span class="two">Technologies</span>
+          </h2>
+          <p class="mx-auto">
+            We leverage the latest technologies and frameworks to build
+            scalable, secure, and high-performance solutions.
+          </p>
+        </div>
+        <div class="tabs-container mx-auto">
+          <ul
+            class="nav nav-tabs demo d-flex flex-wrap justify-content-center mb-5"
+          >
+            <li class="nav-item demo2 px-0 py-0 mx-0">
+              <a
+                class="nav-link active px-1 py-2 py-md-3 fs-6 fw-semibold"
+                aria-controls="frontend"
+                aria-selected="true"
+                data-bs-toggle="tab"
+                href="#frontend"
+                ><i class="fa-solid fa-code me-2 fs-6"></i>Frontend</a
+              >
+            </li>
+            <li class="nav-item demo2 mx-0">
+              <a
+                class="nav-link px-1 py-2 py-md-3 fs-6 fw-semibold"
+                href="#backend"
+                data-bs-toggle="tab"
+                aria-controls="backend"
+                aria-selected="false"
+                ><i class="fa-solid fa-server me-2 fs-6"></i>Backend</a
+              >
+            </li>
+            <li class="nav-item demo2 mx-0">
+              <a
+                class="nav-link px-1 py-2 py-md-3 fs-6 fw-semibold"
+                href="#mobile"
+                data-bs-toggle="tab"
+                aria-controls="mobile"
+                aria-selected="false"
+              >
+                <i class="fa-solid fa-mobile me-2 fs-6"></i>Mobile</a
+              >
+            </li>
+            <li class="nav-item demo2 mx-0">
+              <a
+                class="nav-link px-1 py-2 py-md-3 fs-6 fw-semibold"
+                href="#cloud"
+                data-bs-toggle="tab"
+                aria-controls="cloud"
+                aria-selected="false"
+              >
+                <i class="fa-solid fa-cloud me-2 fs-6"></i>Cloud & DevOps</a
+              >
+            </li>
+            <li class="nav-item demo2 mx-0">
+              <a
+                class="nav-link px-1 py-2 py-md-3 fs-6 fw-semibold"
+                href="#database"
+                data-bs-toggle="tab"
+                aria-controls="database"
+                aria-selected="false"
+                ><i class="fa-solid fa-database me-2 fs-6"></i>Database</a
+              >
+            </li>
+          </ul>
+          <div class="tab-contents position-relative">
+            <div
+              class="frontend tab-pane fade show active"
+              id="frontend"
+              role="tabpanel"
+            >
+              <div class="headline text-center mb-5 mx-auto">
+                <h3 class="fw-bold mb-3">Frontend Technologies</h3>
+                <p class="mx-auto">
+                  Modern frameworks and libraries for creating exceptional user
+                  interfaces
+                </p>
+              </div>
+              <div class="container">
+                <div class="row gx-4 gy-4">
+                  <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 react-js w-100 rounded-4 border-0">
+                      <div class="card-body">
+                        <div
+                          class="icon-bg icon-bg1 rounded-4 d-flex align-items-center justify-content-center mb-4"
+                        >
+                          <i class="fa-brands fa-react text-white"></i>
+                        </div>
+                        <h4 class="card-subtitle fw-bold">React.js</h4>
+                        <p class="card-text mb-3">
+                          Component-based library for building interactive user
+                          interfaces with virtual DOM
+                        </p>
+                        <div class="pills d-flex flex-wrap gap-2">
+                          <span class="badge rounded-pill py-1 fw-medium react"
+                            >JSX</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium react"
+                            >Hooks</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium react"
+                            >Redux</span
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 next-js w-100 rounded-4 border-0">
+                      <div class="card-body">
+                        <div
+                          class="icon-bg icon-bg2 rounded-4 d-flex align-items-center justify-content-center mb-4"
+                        >
+                          <span class="text-white fw-bold">Next</span>
+                        </div>
+                        <h4 class="card-subtitle fw-bold">Next.js</h4>
+                        <p class="card-text mb-3">
+                          Full-stack React framework with server-side rendering
+                          and static generation
+                        </p>
+                        <div class="pills d-flex flex-wrap gap-2">
+                          <span class="badge rounded-pill py-1 fw-medium next"
+                            >SSR</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium next"
+                            >SSG</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium next"
+                            >API Routes</span
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 vue-js w-100 rounded-4 border-0">
+                      <div class="card-body">
+                        <div
+                          class="icon-bg icon-bg3 rounded-4 d-flex align-items-center justify-content-center mb-4"
+                        >
+                          <i class="fa-brands fa-vuejs text-white"></i>
+                        </div>
+                        <h4 class="card-subtitle fw-bold">Vue.js</h4>
+                        <p class="card-text mb-3">
+                          Progressive framework for building user interfaces
+                          with excellent developer experience
+                        </p>
+                        <div class="pills d-flex flex-wrap gap-2">
+                          <span class="badge rounded-pill py-1 fw-medium vue"
+                            >Composition API</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium vue"
+                            >Vuex</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium vue"
+                            >Nuxt</span
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 ang w-100 rounded-4 border-0">
+                      <div class="card-body">
+                        <div
+                          class="icon-bg icon-bg4 rounded-4 d-flex align-items-center justify-content-center mb-4"
+                        >
+                          <i class="fa-brands fa-angular text-white"></i>
+                        </div>
+                        <h4 class="card-subtitle fw-bold">Angular</h4>
+                        <p class="card-text mb-3">
+                          Comprehensive platform for building scalable web
+                          applications
+                        </p>
+                        <div class="pills d-flex flex-wrap gap-2">
+                          <span
+                            class="badge rounded-pill py-1 fw-medium angular"
+                            >TypeScript</span
+                          >
+                          <span
+                            class="badge rounded-pill py-1 fw-medium angular"
+                            >RxJS</span
+                          >
+                          <span
+                            class="badge rounded-pill py-1 fw-medium angular"
+                            >CLI</span
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 tailwind w-100 rounded-4 border-0">
+                      <div class="card-body">
+                        <div
+                          class="icon-bg icon-bg5 rounded-4 d-flex align-items-center justify-content-center mb-4"
+                        >
+                          <i class="fa-brands fa-css3-alt text-white"></i>
+                        </div>
+                        <h4 class="card-subtitle fw-bold">Tailwind CSS</h4>
+                        <p class="card-text mb-3">
+                          Utility-first CSS framework for rapid UI development
+                        </p>
+                        <div class="pills d-flex flex-wrap gap-2">
+                          <span class="badge rounded-pill py-1 fw-medium tw"
+                            >JIT</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium tw"
+                            >Components</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium tw"
+                            >Responsive</span
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 vit w-100 rounded-4 border-0">
+                      <div class="card-body">
+                        <div
+                          class="icon-bg icon-bg6 rounded-4 d-flex align-items-center justify-content-center mb-4"
+                        >
+                          <i class="fa-solid fa-bolt text-white"></i>
+                        </div>
+                        <h4 class="card-subtitle fw-bold">Vite</h4>
+                        <p class="card-text mb-3">
+                          Next generation frontend tooling with lightning fast
+                          builds
+                        </p>
+                        <div class="pills d-flex flex-wrap gap-2">
+                          <span class="badge rounded-pill py-1 fw-medium vite"
+                            >HMR</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium vite"
+                            >ESM</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium vite"
+                            >Rollup</span
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="backend tab-pane fade" id="backend" role="tabpanel">
+              <div class="headline text-center mb-5 mx-auto">
+                <h3 class="fw-bold mb-3">Backend Technologies</h3>
+                <p class="mx-auto">
+                  Robust server-side technologies for scalable and secure
+                  applications
+                </p>
+              </div>
+              <div class="container">
+                <div class="row gx-4 gy-4">
+                  <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 node-js w-100 rounded-4 border-0">
+                      <div class="card-body">
+                        <div
+                          class="icon-bg icon-bg1 rounded-4 d-flex align-items-center justify-content-center mb-4"
+                        >
+                          <i class="fa-brands fa-node-js text-white"></i>
+                        </div>
+                        <h4 class="card-subtitle fw-bold">Node.js</h4>
+                        <p class="card-text mb-3">
+                          JavaScript runtime built on Chrome's V8 engine for
+                          server-side development
+                        </p>
+                        <div class="pills d-flex flex-wrap gap-2">
+                          <span class="badge rounded-pill py-1 fw-medium node"
+                            >Express.js</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium node"
+                            >NPM</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium node"
+                            >TypeScript</span
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 python w-100 rounded-4 border-0">
+                      <div class="card-body">
+                        <div
+                          class="icon-bg icon-bg2 rounded-4 d-flex align-items-center justify-content-center mb-4"
+                        >
+                          <i class="fa-brands fa-python text-white"></i>
+                        </div>
+                        <h4 class="card-subtitle fw-bold">Python</h4>
+                        <p class="card-text mb-3">
+                          Versatile programming language with powerful
+                          frameworks for web development
+                        </p>
+                        <div class="pills d-flex flex-wrap gap-2">
+                          <span class="badge rounded-pill py-1 fw-medium pyt"
+                            >Django</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium pyt"
+                            >FastAPI</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium pyt"
+                            >Flask</span
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 golang w-100 rounded-4 border-0">
+                      <div class="card-body">
+                        <div
+                          class="icon-bg icon-bg3 rounded-4 d-flex align-items-center justify-content-center mb-4"
+                        >
+                          <span class="text-white fw-bold">Go</span>
+                        </div>
+                        <h4 class="card-subtitle fw-bold">Golang</h4>
+                        <p class="card-text mb-3">
+                          Fast, statically typed language designed for modern
+                          software development
+                        </p>
+                        <div class="pills d-flex flex-wrap gap-2">
+                          <span class="badge rounded-pill py-1 fw-medium go"
+                            >Gin</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium go"
+                            >Goroutines</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium go"
+                            >Microservices</span
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 java w-100 rounded-4 border-0">
+                      <div class="card-body">
+                        <div
+                          class="icon-bg icon-bg4 rounded-4 d-flex align-items-center justify-content-center mb-4"
+                        >
+                          <i class="fa-brands fa-java text-white"></i>
+                        </div>
+                        <h4 class="card-subtitle fw-bold">Java</h4>
+                        <p class="card-text mb-3">
+                          Enterprise-grade platform with robust frameworks for
+                          large-scale applications
+                        </p>
+                        <div class="pills d-flex flex-wrap gap-2">
+                          <span class="badge rounded-pill py-1 fw-medium jav"
+                            >Spring Boot</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium jav"
+                            >Hibernate</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium jav"
+                            >Maven</span
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 net-core w-100 rounded-4">
+                      <div class="card-body">
+                        <div
+                          class="icon-bg icon-bg5 rounded-4 d-flex align-items-center justify-content-center mb-4"
+                        >
+                          <span class="text-white fw-bold">.Net</span>
+                        </div>
+                        <h4 class="card-subtitle fw-bold">.Net Core</h4>
+                        <p class="card-text mb-3">
+                          Cross-platform framework for building modern,
+                          cloud-based applications
+                        </p>
+                        <div class="pills d-flex flex-wrap gap-2">
+                          <span class="badge rounded-pill py-1 fw-medium net"
+                            >C#</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium net"
+                            >Entity Framework</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium net"
+                            >Azure</span
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 ruby w-100 rounded-4">
+                      <div class="card-body">
+                        <div
+                          class="icon-bg icon-bg6 rounded-4 d-flex align-items-center justify-content-center mb-4"
+                        >
+                          <i class="fa-solid fa-gem text-white"></i>
+                        </div>
+                        <h4 class="card-subtitle fw-bold">Ruby</h4>
+                        <p class="card-text mb-3">
+                          Dynamic language focused on simplicity and
+                          productivity
+                        </p>
+                        <div class="pills d-flex flex-wrap gap-2">
+                          <span class="badge rounded-pill py-1 fw-medium rub"
+                            >Rails</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium rub"
+                            >Sinatra</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium rub"
+                            >RubyGems</span
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="mobile tab-pane fade" id="mobile" role="tabpanel">
+              <div class="headline text-center mb-5 mx-auto">
+                <h3 class="fw-bold mb-3">Mobile Technologies</h3>
+                <p class="mx-auto">
+                  Native and cross-platform solutions for iOS and Android
+                  development
+                </p>
+              </div>
+              <div class="container">
+                <div class="row gx-4 gy-4">
+                  <div class="col-lg-4 col-md-6">
+                    <div
+                      class="card h-100 react-native w-100 rounded-4 border-0"
+                    >
+                      <div class="card-body">
+                        <div
+                          class="icon-bg icon-bg1 rounded-4 d-flex align-items-center justify-content-center mb-4"
+                        >
+                          <i class="fa-brands fa-react text-white"></i>
+                        </div>
+                        <h4 class="card-subtitle fw-bold">React Native</h4>
+                        <p class="card-text mb-3">
+                          Cross-platform mobile development using React and
+                          JavaScript
+                        </p>
+                        <div class="pills d-flex flex-wrap gap-2">
+                          <span class="badge rounded-pill py-1 fw-medium native"
+                            >Expo</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium native"
+                            >Navigation</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium native"
+                            >Redux</span
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 flutter w-100 rounded-4 border-0">
+                      <div class="card-body">
+                        <div
+                          class="icon-bg icon-bg2 rounded-4 d-flex align-items-center justify-content-center mb-4"
+                        >
+                          <i class="fa-solid fa-mobile text-white"></i>
+                        </div>
+                        <h4 class="card-subtitle fw-bold">Flutter</h4>
+                        <p class="card-text mb-3">
+                          Google's UI toolkit for building natively compiled
+                          applications
+                        </p>
+                        <div class="pills d-flex flex-wrap gap-2">
+                          <span class="badge rounded-pill py-1 fw-medium flut"
+                            >SSR</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium flut"
+                            >SSG</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium flut"
+                            >API Routes</span
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 ios-native w-100 rounded-4 border-0">
+                      <div class="card-body">
+                        <div
+                          class="icon-bg icon-bg3 rounded-4 d-flex align-items-center justify-content-center mb-4"
+                        >
+                          <i class="fa-brands fa-apple text-white"></i>
+                        </div>
+                        <h4 class="card-subtitle fw-bold">iOS Native</h4>
+                        <p class="card-text mb-3">
+                          Native iOS development using Swift and Xcode
+                        </p>
+                        <div class="pills d-flex flex-wrap gap-2">
+                          <span class="badge rounded-pill py-1 fw-medium ios"
+                            >Swift</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium ios"
+                            >SwiftUI</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium ios"
+                            >Core Data</span
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-4 col-md-6">
+                    <div
+                      class="card h-100 android-native w-100 rounded-4 border-0"
+                    >
+                      <div class="card-body">
+                        <div
+                          class="icon-bg icon-bg4 rounded-4 d-flex align-items-center justify-content-center mb-4"
+                        >
+                          <i class="fa-brands fa-android text-white"></i>
+                        </div>
+                        <h4 class="card-subtitle fw-bold">Android Native</h4>
+                        <p class="card-text mb-3">
+                          Native Android development using Kotlin and Android
+                          Studio
+                        </p>
+                        <div class="pills d-flex flex-wrap gap-2">
+                          <span
+                            class="badge rounded-pill py-1 fw-medium android"
+                            >Kotlin</span
+                          >
+                          <span
+                            class="badge rounded-pill py-1 fw-medium android"
+                            >Jetpack</span
+                          >
+                          <span
+                            class="badge rounded-pill py-1 fw-medium android"
+                            >Room</span
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 xamarin w-100 rounded-4 border-0">
+                      <div class="card-body">
+                        <div
+                          class="icon-bg icon-bg5 rounded-4 d-flex align-items-center justify-content-center mb-4"
+                        >
+                          <i class="fa-solid fa-code text-white"></i>
+                        </div>
+                        <h4 class="card-subtitle fw-bold">Xamarin</h4>
+                        <p class="card-text mb-3">
+                          Microsoft's cross-platform solution using C# and .NET
+                        </p>
+                        <div class="pills d-flex flex-wrap gap-2">
+                          <span class="badge rounded-pill py-1 fw-medium xam"
+                            >C#</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium xam"
+                            >Forms</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium xam"
+                            >MVVM</span
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 pwa w-100 rounded-4 border-0">
+                      <div class="card-body">
+                        <div
+                          class="icon-bg icon-bg6 rounded-4 d-flex align-items-center justify-content-center mb-4"
+                        >
+                          <i class="fa-solid fa-globe text-white"></i>
+                        </div>
+                        <h4 class="card-subtitle fw-bold">PWA</h4>
+                        <p class="card-text mb-3">
+                          Progressive Web Apps with native-like mobile
+                          experiences
+                        </p>
+                        <div class="pills d-flex flex-wrap gap-2">
+                          <span class="badge rounded-pill py-1 fw-medium pw"
+                            >Service Worker</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium pw"
+                            >Manifest</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium pw"
+                            >Offline</span
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="cloud tab-pane fade" id="cloud" role="tabpanel">
+              <div class="headline text-center mb-5 mx-auto">
+                <h3 class="fw-bold mb-3">Cloud & DevOps</h3>
+                <p class="mx-auto">
+                  Modern cloud infrastructure and deployment technologies
+                </p>
+              </div>
+              <div class="container">
+                <div class="row gx-4 gy-4">
+                  <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 amazon-aws w-100 rounded-4 border-0">
+                      <div class="card-body">
+                        <div
+                          class="icon-bg icon-bg1 rounded-4 d-flex align-items-center justify-content-center mb-4"
+                        >
+                          <i class="fa-brands fa-aws text-white"></i>
+                        </div>
+                        <h4 class="card-subtitle fw-bold">Amazon AWS</h4>
+                        <p class="card-text mb-3">
+                          Comprehensive cloud computing platform with extensive
+                          services
+                        </p>
+                        <div class="pills d-flex flex-wrap gap-2">
+                          <span class="badge rounded-pill py-1 fw-medium aws"
+                            >EC2</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium aws"
+                            >Lambda</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium aws"
+                            >S3</span
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 ms-azure w-100 rounded-4 border-0">
+                      <div class="card-body">
+                        <div
+                          class="icon-bg icon-bg2 rounded-4 d-flex align-items-center justify-content-center mb-4"
+                        >
+                          <i class="fa-brands fa-microsoft text-white"></i>
+                        </div>
+                        <h4 class="card-subtitle fw-bold">Microsoft Azure</h4>
+                        <p class="card-text mb-3">
+                          Enterprise cloud platform with integrated development
+                          tools
+                        </p>
+                        <div class="pills d-flex flex-wrap gap-2">
+                          <span class="badge rounded-pill py-1 fw-medium azure"
+                            >App Service</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium azure"
+                            >Functions</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium azure"
+                            >DevOps</span
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-4 col-md-6">
+                    <div
+                      class="card h-100 google-cloud w-100 rounded-4 border-0"
+                    >
+                      <div class="card-body">
+                        <div
+                          class="icon-bg icon-bg3 rounded-4 d-flex align-items-center justify-content-center mb-4"
+                        >
+                          <i class="fa-brands fa-google text-white"></i>
+                        </div>
+                        <h4 class="card-subtitle fw-bold">Google Cloud</h4>
+                        <p class="card-text mb-3">
+                          Google's cloud computing platform with AI and ML
+                          capabilities
+                        </p>
+                        <div class="pills d-flex flex-wrap gap-2">
+                          <span class="badge rounded-pill py-1 fw-medium google"
+                            >Compute Engine</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium google"
+                            >Cloud Run</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium google"
+                            >BigQuery</span
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 docker w-100 rounded-4 border-0">
+                      <div class="card-body">
+                        <div
+                          class="icon-bg icon-bg4 rounded-4 d-flex align-items-center justify-content-center mb-4"
+                        >
+                          <i class="fa-brands fa-docker text-white"></i>
+                        </div>
+                        <h4 class="card-subtitle fw-bold">Angular</h4>
+                        <p class="card-text mb-3">
+                          Comprehensive platform for building scalable web
+                          applications
+                        </p>
+                        <div class="pills d-flex flex-wrap gap-2">
+                          <span class="badge rounded-pill py-1 fw-medium dock"
+                            >Containers</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium dock"
+                            >Images</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium dock"
+                            >Compose</span
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 kubernetes w-100 rounded-4 border-0">
+                      <div class="card-body">
+                        <div
+                          class="icon-bg icon-bg5 rounded-4 d-flex align-items-center justify-content-center mb-4"
+                        >
+                          <span class="text-white fw-bold">K8s</span>
+                        </div>
+                        <h4 class="card-subtitle fw-bold">Kubernetes</h4>
+                        <p class="card-text mb-3">
+                          Container orchestration system for automating
+                          deployment and scaling
+                        </p>
+                        <div class="pills d-flex flex-wrap gap-2">
+                          <span class="badge rounded-pill py-1 fw-medium kuber"
+                            >Pods</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium kuber"
+                            >Services</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium kuber"
+                            >Helm</span
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-4 col-md-6">
+                    <div
+                      class="card h-100 ci-cd-pipeline w-100 rounded-4 border-0"
+                    >
+                      <div class="card-body">
+                        <div
+                          class="icon-bg icon-bg6 rounded-4 d-flex align-items-center justify-content-center mb-4"
+                        >
+                          <i class="fa-brands fa-jenkins text-white"></i>
+                        </div>
+                        <h4 class="card-subtitle fw-bold">CI/CD Pipeline</h4>
+                        <p class="card-text mb-3">
+                          Automated build, test, and deployment workflows
+                        </p>
+                        <div class="pills d-flex flex-wrap gap-2">
+                          <span
+                            class="badge rounded-pill py-1 fw-medium pipeline"
+                            >Jenkins</span
+                          >
+                          <span
+                            class="badge rounded-pill py-1 fw-medium pipeline"
+                            >GitHub Actions</span
+                          >
+                          <span
+                            class="badge rounded-pill py-1 fw-medium pipeline"
+                            >GitLab CI</span
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="database tab-pane fade" id="database" role="tabpanel">
+              <div class="headline text-center mb-5 mx-auto">
+                <h3 class="fw-bold mb-3">Database Technologies</h3>
+                <p class="mx-auto">
+                  Robust data storage solutions for modern applications
+                </p>
+              </div>
+              <div class="container">
+                <div class="row gx-4 gy-4">
+                  <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 post-sql w-100 rounded-4 border-0">
+                      <div class="card-body">
+                        <div
+                          class="icon-bg icon-bg1 rounded-4 d-flex align-items-center justify-content-center mb-4"
+                        >
+                          <i class="fa-solid fa-database text-white"></i>
+                        </div>
+                        <h4 class="card-subtitle fw-bold">PostgreSQL</h4>
+                        <p class="card-text mb-3">
+                          Advanced open-source relational database with JSON
+                          support
+                        </p>
+                        <div class="pills d-flex flex-wrap gap-2">
+                          <span class="badge rounded-pill py-1 fw-medium sql"
+                            >ACID</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium sql"
+                            >JSON</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium sql"
+                            >Extensions</span
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 mongo-db w-100 rounded-4 border-0">
+                      <div class="card-body">
+                        <div
+                          class="icon-bg icon-bg2 rounded-4 d-flex align-items-center justify-content-center mb-4"
+                        >
+                          <span class="text-white fw-bold">Mongo</span>
+                        </div>
+                        <h4 class="card-subtitle fw-bold">Next.js</h4>
+                        <p class="card-text mb-3">
+                          Full-stack React framework with server-side rendering
+                          and static generation
+                        </p>
+                        <div class="pills d-flex flex-wrap gap-2">
+                          <span class="badge rounded-pill py-1 fw-medium mongo"
+                            >Documents</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium mongo"
+                            >Aggregation</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium mongo"
+                            >Sharding</span
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 redis w-100 rounded-4 border-0">
+                      <div class="card-body">
+                        <div
+                          class="icon-bg icon-bg3 rounded-4 d-flex align-items-center justify-content-center mb-4"
+                        >
+                          <i class="fa-solid fa-fire text-white"></i>
+                        </div>
+                        <h4 class="card-subtitle fw-bold">Redis</h4>
+                        <p class="card-text mb-3">
+                          In-memory data structure store for caching and
+                          real-time applications
+                        </p>
+                        <div class="pills d-flex flex-wrap gap-2">
+                          <span class="badge rounded-pill py-1 fw-medium red"
+                            >Cache</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium red"
+                            >Pub/Sub</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium red"
+                            >Streams</span
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 my-sql w-100 rounded-4 border-0">
+                      <div class="card-body">
+                        <div
+                          class="icon-bg icon-bg4 rounded-4 d-flex align-items-center justify-content-center mb-4"
+                        >
+                          <i class="fa-solid fa-database text-white"></i>
+                        </div>
+                        <h4 class="card-subtitle fw-bold">MySQL</h4>
+                        <p class="card-text mb-3">
+                          Popular open-source relational database management
+                          system
+                        </p>
+                        <div class="pills d-flex flex-wrap gap-2">
+                          <span class="badge rounded-pill py-1 fw-medium my"
+                            >InnoDB</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium my"
+                            >Replication</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium my"
+                            >Clustering</span
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-4 col-md-6">
+                    <div
+                      class="card h-100 elasticsearc w-100 rounded-4 border-0"
+                    >
+                      <div class="card-body">
+                        <div
+                          class="icon-bg icon-bg5 rounded-4 d-flex align-items-center justify-content-center mb-4"
+                        >
+                          <i class="fa-solid fa-chart-line text-white"></i>
+                        </div>
+                        <h4 class="card-subtitle fw-bold">Elasticsearch</h4>
+                        <p class="card-text mb-3">
+                          Distributed search and analytics engine for complex
+                          queries
+                        </p>
+                        <div class="pills d-flex flex-wrap gap-2">
+                          <span class="badge rounded-pill py-1 fw-medium search"
+                            >Search</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium search"
+                            >Analytics</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium search"
+                            >Kibana</span
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 graph-ql w-100 rounded-4 border-0">
+                      <div class="card-body">
+                        <div
+                          class="icon-bg icon-bg6 rounded-4 d-flex align-items-center justify-content-center mb-4"
+                        >
+                          <i class="fa-solid fa-diagram-project text-white"></i>
+                        </div>
+                        <h4 class="card-subtitle fw-bold">GraphQL</h4>
+                        <p class="card-text mb-3">
+                          Query language and runtime for APIs with flexible data
+                          fetching
+                        </p>
+                        <div class="pills d-flex flex-wrap gap-2">
+                          <span class="badge rounded-pill py-1 fw-medium ql"
+                            >Schema</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium ql"
+                            >Resolvers</span
+                          >
+                          <span class="badge rounded-pill py-1 fw-medium ql"
+                            >Apollo</span
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- End of Technology Section -->
+    <!-- Start of Testimonials Section -->
+    <section id="testimonials">
+      <div class="container mx-auto">
+        <div class="headline text-center">
+          <span
+            class="badge rounded-pill d-inline-flex align-items-center gap-2 px-3 py-2 fw-medium"
+            ><i class="fa-solid fa-heart"></i>Client Testimonials</span
+          >
+          <h2 class="mb-4">
+            <span class="one1">What Our</span>
+            <span class="two2">Clients Say</span>
+          </h2>
+          <p class="mx-auto">
+            Don't just take our word for it. Here's what our clients have to say
+            about working with us.
+          </p>
+        </div>
+        <!-- Testimonial Carousel -->
+        <div class="container overflow-hidden">
+          <div
+            id="testimonialCarousel"
+            class="carousel slide carousel-dark"
+            data-bs-ride="carousel"
+          >
+            <div class="carousel-inner px-3 px-lg-4 py-3 mx-auto">
+              <div class="carousel-item w-100 active">
+                <div class="testimonial-1 d-block w-100">
+                  <div
+                    class="demo position-relative bg-white rounded-5 p-5 mx-auto"
+                  >
+                    <!-- Gradient Overlay -->
+                    <div
+                      class="grad position-absolute top-0 bottom-0 start-0 end-0 opacity-0"
+                    ></div>
+                    <!-- Top Section -->
+                    <div
+                      class="top position-relative d-flex flex-column flex-md-row gap-3 align-items-start align-items-md-center justify-content-between"
+                    >
+                      <div class="top-left d-flex align-items-center gap-3">
+                        <div
+                          class="icon-bg rounded-4 d-flex align-items-center justify-content-center"
+                        >
+                          <i class="fa-solid fa-quote-left"></i>
+                        </div>
+                        <div class="parent d-flex flex-column row-gap-2">
+                          <div class="stars d-flex gap-1">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                          </div>
+                          <span>5.0 Rating</span>
+                        </div>
+                      </div>
+                      <span class="badge rounded-pill fw-bold px-3 py-2"
+                        ><i class="fa-solid fa-circle-check me-2"></i
+                        >Verified</span
+                      >
+                    </div>
+                    <p class="statement position-relative fw-normal fs-5">
+                      "Clarity transformed our entire digital presence. Their
+                      team's expertise and dedication resulted in a 300%
+                      increase in our online sales. Absolutely phenomenal work!"
+                    </p>
+                    <div class="devider"></div>
+                    <div
+                      class="author-info position-relative d-flex align-items-center justify-content-center justify-content-md-between"
+                    >
+                      <div
+                        class="d-flex flex-column flex-md-row align-items-center gap-4"
+                      >
+                        <div class="position-relative">
+                          <img
+                            src="./images/avatar-1-CwUcGkzI.jpg"
+                            class="rounded-circle object-fit-cover"
+                            alt="Ahmed Al-Farsi"
+                          />
+                          <div
+                            class="checked position-absolute rounded-circle d-flex align-items-center justify-content-center"
+                          >
+                            <i class="fa-solid fa-check text-white fs-6"></i>
+                          </div>
+                        </div>
+                        <div class="info">
+                          <div class="name fw-bold">Ahmed Al-Farsi</div>
+                          <div class="title fs-6">CEO, RetailMax</div>
+                          <div class="social d-flex align-items-center">
+                            <i class="fa-brands fa-linkedin"></i>
+                            <span>Verified on LinkedIn</span>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="text-end d-none d-md-block">
+                        <div class="one fw-bold">300%</div>
+                        <div class="two fw-medium">Growth</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="carousel-item w-100">
+                <div class="testimonial-2 d-block w-100">
+                  <div
+                    class="demo position-relative bg-white rounded-5 p-5 mx-auto"
+                  >
+                    <!-- Gradient Overlay -->
+                    <div
+                      class="grad position-absolute top-0 bottom-0 start-0 end-0 opacity-0"
+                    ></div>
+                    <!-- Top Section -->
+                    <div
+                      class="top position-relative d-flex flex-column flex-md-row gap-3 align-items-start align-items-md-center justify-content-between"
+                    >
+                      <div class="top-left d-flex align-items-center gap-3">
+                        <div
+                          class="icon-bg rounded-4 d-flex align-items-center justify-content-center"
+                        >
+                          <i class="fa-solid fa-quote-left"></i>
+                        </div>
+                        <div class="parent d-flex flex-column row-gap-2">
+                          <div class="stars d-flex gap-1">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                          </div>
+                          <span>5.0 Rating</span>
+                        </div>
+                      </div>
+                      <span class="badge rounded-pill fw-bold px-3 py-2"
+                        ><i class="fa-solid fa-circle-check me-2"></i
+                        >Verified</span
+                      >
+                    </div>
+                    <p class="statement position-relative fw-normal fs-5">
+                      "The telemedicine platform they built for us has
+                      revolutionized how we serve our patients. The security,
+                      reliability, and user experience are all top-notch."
+                    </p>
+                    <div class="devider"></div>
+                    <div
+                      class="author-info position-relative d-flex align-items-center justify-content-center justify-content-md-between"
+                    >
+                      <div
+                        class="d-flex flex-column flex-md-row align-items-center gap-4"
+                      >
+                        <div class="position-relative">
+                          <img
+                            src="./images/avatar-2-DvihTPKl.jpg"
+                            class="rounded-circle object-fit-cover"
+                            alt="Ahmed Al-Farsi"
+                          />
+                          <div
+                            class="checked position-absolute rounded-circle d-flex align-items-center justify-content-center"
+                          >
+                            <i class="fa-solid fa-check text-white fs-6"></i>
+                          </div>
+                        </div>
+                        <div class="info">
+                          <div class="name fw-bold">Dr. Michael Chen</div>
+                          <div class="title fs-6">Director, MedCare</div>
+                          <div class="social d-flex align-items-center">
+                            <i class="fa-brands fa-linkedin"></i>
+                            <span>Verified on LinkedIn</span>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="text-end d-none d-md-block">
+                        <div class="one fw-bold">100K+</div>
+                        <div class="two fw-medium">Patients</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="carousel-item w-100">
+                <div class="testimonial-3 d-block w-100">
+                  <div
+                    class="demo position-relative bg-white rounded-5 p-5 mx-auto"
+                  >
+                    <!-- Gradient Overlay -->
+                    <div
+                      class="grad position-absolute top-0 bottom-0 start-0 end-0 opacity-0"
+                    ></div>
+                    <!-- Top Section -->
+                    <div
+                      class="top position-relative d-flex flex-column flex-md-row gap-3 align-items-start align-items-md-center justify-content-between"
+                    >
+                      <div class="top-left d-flex align-items-center gap-3">
+                        <div
+                          class="icon-bg rounded-4 d-flex align-items-center justify-content-center"
+                        >
+                          <i class="fa-solid fa-quote-left"></i>
+                        </div>
+                        <div class="parent d-flex flex-column row-gap-2">
+                          <div class="stars d-flex gap-1">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                          </div>
+                          <span>5.0 Rating</span>
+                        </div>
+                      </div>
+                      <span class="badge rounded-pill fw-bold px-3 py-2"
+                        ><i class="fa-solid fa-circle-check me-2"></i
+                        >Verified</span
+                      >
+                    </div>
+                    <p class="statement position-relative fw-normal fs-5">
+                      "Working with Clarity was a game-changer. Their mobile
+                      banking app exceeded all our expectations and has
+                      processed over $1 billion in transactions."
+                    </p>
+                    <div class="devider"></div>
+                    <div
+                      class="author-info position-relative d-flex align-items-center justify-content-center justify-content-md-between"
+                    >
+                      <div
+                        class="d-flex flex-column flex-md-row align-items-center gap-4"
+                      >
+                        <div class="position-relative">
+                          <img
+                            src="./images/avatar-3-MKRsHcFc.jpg"
+                            class="rounded-circle object-fit-cover"
+                            alt="Ahmed Al-Farsi"
+                          />
+                          <div
+                            class="checked position-absolute rounded-circle d-flex align-items-center justify-content-center"
+                          >
+                            <i class="fa-solid fa-check text-white fs-6"></i>
+                          </div>
+                        </div>
+                        <div class="info">
+                          <div class="name fw-bold">Eslam Salah</div>
+                          <div class="title fs-6">CTO, FinanceFlow</div>
+                          <div class="social d-flex align-items-center">
+                            <i class="fa-brands fa-linkedin"></i>
+                            <span>Verified on LinkedIn</span>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="text-end d-none d-md-block">
+                        <div class="one fw-bold">$1B+</div>
+                        <div class="two fw-medium">Processed</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="carousel-item w-100">
+                <div class="testimonial-4 d-block w-100">
+                  <div
+                    class="demo position-relative bg-white rounded-5 p-5 mx-auto"
+                  >
+                    <!-- Gradient Overlay -->
+                    <div
+                      class="grad position-absolute top-0 bottom-0 start-0 end-0 opacity-0"
+                    ></div>
+                    <!-- Top Section -->
+                    <div
+                      class="top position-relative d-flex flex-column flex-md-row gap-3 align-items-start align-items-md-center justify-content-between"
+                    >
+                      <div class="top-left d-flex align-items-center gap-3">
+                        <div
+                          class="icon-bg rounded-4 d-flex align-items-center justify-content-center"
+                        >
+                          <i class="fa-solid fa-quote-left"></i>
+                        </div>
+                        <div class="parent d-flex flex-column row-gap-2">
+                          <div class="stars d-flex gap-1">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                          </div>
+                          <span>5.0 Rating</span>
+                        </div>
+                      </div>
+                      <span class="badge rounded-pill fw-bold px-3 py-2"
+                        ><i class="fa-solid fa-circle-check me-2"></i
+                        >Verified</span
+                      >
+                    </div>
+                    <p class="statement position-relative fw-normal fs-5">
+                      "The AI-powered analytics dashboard they created has given
+                      us insights we never had before. Our decision-making
+                      process has become so much more data-driven and
+                      effective."
+                    </p>
+                    <div class="devider"></div>
+                    <div
+                      class="author-info position-relative d-flex align-items-center justify-content-center justify-content-md-between"
+                    >
+                      <div
+                        class="d-flex flex-column flex-md-row align-items-center gap-4"
+                      >
+                        <div class="position-relative">
+                          <img
+                            src="./images/avatar-4-CDQD_dyw.jpg"
+                            class="rounded-circle object-fit-cover"
+                            alt="Ahmed Al-Farsi"
+                          />
+                          <div
+                            class="checked position-absolute rounded-circle d-flex align-items-center justify-content-center"
+                          >
+                            <i class="fa-solid fa-check text-white fs-6"></i>
+                          </div>
+                        </div>
+                        <div class="info">
+                          <div class="name fw-bold">James Wilson</div>
+                          <div class="title fs-6">
+                            VP of Operations, TechCorp
+                          </div>
+                          <div class="social d-flex align-items-center">
+                            <i class="fa-brands fa-linkedin"></i>
+                            <span>Verified on LinkedIn</span>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="text-end d-none d-md-block">
+                        <div class="one fw-bold">10X</div>
+                        <div class="two fw-medium">Insights</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="carousel-item w-100">
+                <div class="testimonial-5 d-block w-100">
+                  <div
+                    class="demo position-relative bg-white rounded-5 p-5 mx-auto"
+                  >
+                    <!-- Gradient Overlay -->
+                    <div
+                      class="grad position-absolute top-0 bottom-0 start-0 end-0 opacity-0"
+                    ></div>
+                    <!-- Top Section -->
+                    <div
+                      class="top position-relative d-flex flex-column flex-md-row gap-3 align-items-start align-items-md-center justify-content-between"
+                    >
+                      <div class="top-left d-flex align-items-center gap-3">
+                        <div
+                          class="icon-bg rounded-4 d-flex align-items-center justify-content-center"
+                        >
+                          <i class="fa-solid fa-quote-left"></i>
+                        </div>
+                        <div class="parent d-flex flex-column row-gap-2">
+                          <div class="stars d-flex gap-1">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                          </div>
+                          <span>5.0 Rating</span>
+                        </div>
+                      </div>
+                      <span class="badge rounded-pill fw-bold px-3 py-2"
+                        ><i class="fa-solid fa-circle-check me-2"></i
+                        >Verified</span
+                      >
+                    </div>
+                    <p class="statement position-relative fw-normal fs-5">
+                      "Their cloud migration service was flawless. Zero
+                      downtime, improved performance, and significant cost
+                      savings. The team's expertise is unmatched."
+                    </p>
+                    <div class="devider"></div>
+                    <div
+                      class="author-info position-relative d-flex align-items-center justify-content-center justify-content-md-between"
+                    >
+                      <div
+                        class="d-flex flex-column flex-md-row align-items-center gap-4"
+                      >
+                        <div class="position-relative">
+                          <img
+                            src="./images/avatar-4-CDQD_dyw.jpg"
+                            class="rounded-circle object-fit-cover"
+                            alt="Ahmed Al-Farsi"
+                          />
+                          <div
+                            class="checked position-absolute rounded-circle d-flex align-items-center justify-content-center"
+                          >
+                            <i class="fa-solid fa-check text-white fs-6"></i>
+                          </div>
+                        </div>
+                        <div class="info">
+                          <div class="name fw-bold">Omar Wael</div>
+                          <div class="title fs-6">IT Director, GlobalTech</div>
+                          <div class="social d-flex align-items-center">
+                            <i class="fa-brands fa-linkedin"></i>
+                            <span>Verified on LinkedIn</span>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="text-end d-none d-md-block">
+                        <div class="one fw-bold">0%</div>
+                        <div class="two fw-medium">Downtime</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-indicators position-relative">
+              <button
+                type="button"
+                data-bs-target="#testimonialCarousel"
+                data-bs-slide-to="0"
+                class="active test"
+                aria-current="true"
+                aria-label="Slide 1"
+              ></button>
+              <button
+                type="button"
+                data-bs-target="#testimonialCarousel"
+                data-bs-slide-to="1"
+                class="test"
+                aria-label="Slide 2"
+              ></button>
+              <button
+                type="button"
+                data-bs-target="#testimonialCarousel"
+                data-bs-slide-to="2"
+                class="test"
+                aria-label="Slide 3"
+              ></button>
+              <button
+                type="button"
+                data-bs-target="#testimonialCarousel"
+                data-bs-slide-to="3"
+                class="test"
+                aria-label="Slide 4"
+              ></button>
+              <button
+                type="button"
+                data-bs-target="#testimonialCarousel"
+                data-bs-slide-to="4"
+                class="test"
+                aria-label="Slide 5"
+              ></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- End of Testimonials Section -->
+    <!-- Start of FAQ Section -->
+    <section id="faq" class="bg-white">
+      <div class="container mx-auto px-3">
+        <div class="headline text-center">
+          <span
+            class="badge rounded-pill d-inline-flex align-items-center gap-2 px-3 py-2 fw-medium"
+            ><i class="fa-solid fa-circle-question"></i>FAQ</span
+          >
+          <h2 class="mb-4">
+            <span class="one">Frequently Asked</span>
+            <span class="two">Questions</span>
+          </h2>
+          <p class="mx-auto">
+            Find answers to common questions about our services, process, and
+            how we can help transform your business.
+          </p>
+        </div>
+        <div class="faq-container mx-auto" id="faqAccordion">
+          <!-- FAQ1 -->
+          <div class="faq-item bg-white rounded-4 overflow-hidden">
+            <button
+              class="btn rounded-4 w-100 d-flex align-items-center justify-content-between p-4 text-start"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#faq-1"
+              aria-expanded="false"
+              aria-controls="collapseExample"
+            >
+              <span class="fw-semibold">What services Does Clarity offer?</span>
+              <div
+                class="icon-bg d-flex flex-shrink-0 rounded-circle align-items-center justify-content-center"
+              >
+                <i class="fa-solid fa-chevron-down"></i>
+              </div>
+            </button>
+            <div class="collapse" id="faq-1" data-bs-parent="#faqAccordion">
+              <div class="card card-body px-3 pb-3 pt-2 border-0">
+                We offer a comprehensive range of digital services including web
+                development, mobile applications, cloud solutions, AI & machine
+                learning, digital marketing, and UI/UX design. Our team
+                specializes in creating custom solutions tailored to your
+                specific business needs, from initial concept through to
+                deployment and ongoing support.
+              </div>
+            </div>
+          </div>
+          <!-- FAQ2 -->
+          <div class="faq-item bg-white rounded-4 overflow-hidden">
+            <button
+              class="btn rounded-4 w-100 d-flex align-items-center justify-content-between p-4 text-start"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#faq-2"
+              aria-expanded="false"
+              aria-controls="collapseExample"
+            >
+              <span class="fw-semibold"
+                >How long does a typical project take?</span
+              >
+              <div
+                class="icon-bg d-flex flex-shrink-0 rounded-circle align-items-center justify-content-center"
+              >
+                <i class="fa-solid fa-chevron-down"></i>
+              </div>
+            </button>
+            <div class="collapse" id="faq-2" data-bs-parent="#faqAccordion">
+              <div class="card card-body px-3 pb-3 pt-2 border-0">
+                Project timelines vary based on complexity and scope. A simple
+                website might take 4-6 weeks, while a complex web application or
+                mobile app could take 3-6 months. We provide detailed project
+                timelines during our initial consultation and keep you updated
+                throughout the development process with regular milestones and
+                deliverables.
+              </div>
+            </div>
+          </div>
+          <!-- FAQ3 -->
+          <div class="faq-item bg-white rounded-4 overflow-hidden">
+            <button
+              class="btn rounded-4 w-100 d-flex align-items-center justify-content-between p-4 text-start"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#faq-3"
+              aria-expanded="false"
+              aria-controls="collapseExample"
+            >
+              <span class="fw-semibold">What is your development process?</span>
+              <div
+                class="icon-bg d-flex flex-shrink-0 rounded-circle align-items-center justify-content-center"
+              >
+                <i class="fa-solid fa-chevron-down"></i>
+              </div>
+            </button>
+            <div class="collapse" id="faq-3" data-bs-parent="#faqAccordion">
+              <div class="card card-body px-3 pb-3 pt-2 border-0">
+                <span class="mb-3"
+                  >We follow an agile development methodology that
+                  includes:</span
+                >
+                <span class="mb-3"
+                  ><i class="fa-solid fa-check me-3 mt-1"></i
+                  ><strong>Discovery & Planning:</strong> Understanding your
+                  requirements and goals</span
+                >
+                <span class="mb-3"
+                  ><i class="fa-solid fa-check me-3 mt-1"></i
+                  ><strong>Design:</strong> Creating wireframes and visual
+                  designs</span
+                >
+                <span class="mb-3"
+                  ><i class="fa-solid fa-check me-3 mt-1"></i
+                  ><strong>Development:</strong> Building your solution with
+                  regular updates</span
+                >
+                <span class="mb-3"
+                  ><i class="fa-solid fa-check me-3 mt-1"></i
+                  ><strong>Testing:</strong> Rigorous QA and user testing</span
+                >
+                <span class="mb-3"
+                  ><i class="fa-solid fa-check me-3 mt-1"></i
+                  ><strong>Deployment:</strong> Launch and ongoing support</span
+                >
+              </div>
+            </div>
+          </div>
+          <!-- FAQ4 -->
+          <div class="faq-item bg-white rounded-4 overflow-hidden">
+            <button
+              class="btn rounded-4 w-100 d-flex align-items-center justify-content-between p-4 text-start"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#faq-4"
+              aria-expanded="false"
+              aria-controls="collapseExample"
+            >
+              <span class="fw-semibold"
+                >Do you provide ongoing support and maintenance?</span
+              >
+              <div
+                class="icon-bg d-flex flex-shrink-0 rounded-circle align-items-center justify-content-center"
+              >
+                <i class="fa-solid fa-chevron-down"></i>
+              </div>
+            </button>
+            <div class="collapse" id="faq-4" data-bs-parent="#faqAccordion">
+              <div class="card card-body px-3 pb-3 pt-2 border-0">
+                Yes! We offer comprehensive support and maintenance packages to
+                ensure your solution continues to perform optimally. This
+                includes bug fixes, security updates, performance optimization,
+                feature enhancements, and technical support. We can customize a
+                maintenance plan that fits your specific needs and budget.
+              </div>
+            </div>
+          </div>
+          <!-- FAQ5 -->
+          <div class="faq-item bg-white rounded-4 overflow-hidden">
+            <button
+              class="btn rounded-4 w-100 d-flex align-items-center justify-content-between p-4 text-start"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#faq-5"
+              aria-expanded="false"
+              aria-controls="collapseExample"
+            >
+              <span class="fw-semibold"
+                >What technologies do you work with?</span
+              >
+              <div
+                class="icon-bg d-flex flex-shrink-0 rounded-circle align-items-center justify-content-center"
+              >
+                <i class="fa-solid fa-chevron-down"></i>
+              </div>
+            </button>
+            <div class="collapse" id="faq-5" data-bs-parent="#faqAccordion">
+              <div class="card card-body px-3 pb-3 pt-2 border-0">
+                We work with cutting-edge technologies across the full stack.
+                For frontend, we use React, Vue.js, Angular, and Next.js. Our
+                backend expertise includes Node.js, Python, Golang, and Java.
+                We're proficient in cloud platforms like AWS, Azure, and Google
+                Cloud, and work with both SQL and NoSQL databases. We always
+                choose the best technology stack for your specific project
+                requirements.
+              </div>
+            </div>
+          </div>
+          <!-- FAQ6 -->
+          <div class="faq-item bg-white rounded-4 overflow-hidden">
+            <button
+              class="btn rounded-4 w-100 d-flex align-items-center justify-content-between p-4 text-start"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#faq-6"
+              aria-expanded="false"
+              aria-controls="collapseExample"
+            >
+              <span class="fw-semibold"
+                >How do you ensure project security and data privacy?</span
+              >
+              <div
+                class="icon-bg d-flex flex-shrink-0 rounded-circle align-items-center justify-content-center"
+              >
+                <i class="fa-solid fa-chevron-down"></i>
+              </div>
+            </button>
+            <div class="collapse" id="faq-6" data-bs-parent="#faqAccordion">
+              <div class="card card-body px-3 pb-3 pt-2 border-0">
+                Security is our top priority. We implement industry-standard
+                security practices including encryption, secure authentication,
+                regular security audits, and compliance with data protection
+                regulations (GDPR, HIPAA, etc.). All our developers sign NDAs,
+                and we use secure development practices throughout the entire
+                project lifecycle. We also provide security documentation and
+                training for your team.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- End of FAQ Section -->
+    <!-- Start of Contact Section -->
+    <section id="contact" class="bg-white position-relative overflow-hidden">
+      <div class="overlay position-absolute"></div>
+      <div class="gradient position-absolute rounded-circle"></div>
+      <div class="bottom-right position-absolute rounded-circle"></div>
+      <div class="container mx-auto px-3 position-relative">
+        <div class="headline text-center mb-2">
+          <span
+            class="badge rounded-pill d-inline-flex align-items-center gap-2 px-3 py-2 fw-medium"
+            ><i class="fa-solid fa-rocket"></i>Let's Start Your Journey</span
+          >
+          <h2 class="mb-4">
+            <span class="one">Ready to</span><br />
+            <span class="two">Transform?</span>
+          </h2>
+          <p class="mx-auto">
+            Take the first step towards digital excellence. Our experts are
+            ready to turn your vision into reality.
+          </p>
+        </div>
+        <div class="form-container mx-auto rounded-5 mt-5">
+          <div class="bg-white overflow-hidden rounded-5">
+            <div class="container px-0">
+              <div class="row">
+                <div class="first col-12 col-lg-8 p-4 p-lg-5">
+                  <div class="form-title">
+                    <h3 class="fs-4 fw-bold mb-3">
+                      Get Your Free Consultation
+                    </h3>
+                    <p>
+                      Fill out the form and we'll get back to you within 24
+                      hours with a personalized proposal.
+                    </p>
+                  </div>
+                  <form>
+                    <div class="container px-0">
+                      <div class="row g-4">
+                        <div class="col-12 col-md-6">
+                          <label
+                            for="firstName"
+                            class="d-block fw-semibold mb-2"
+                            >First Name *</label
+                          >
+                          <input
+                            type="text"
+                            name="firstName"
+                            id="firstName"
+                            placeholder="John"
+                            class="w-100 py-3 rounded-4"
+                            required
+                          />
+                        </div>
+                        <div class="col-12 col-md-6">
+                          <label for="lastName" class="d-block fw-semibold mb-2"
+                            >Last Name *</label
+                          >
+                          <input
+                            type="text"
+                            name="lastName"
+                            id="lastName"
+                            placeholder="Doe"
+                            class="w-100 py-3 rounded-4"
+                            required
+                          />
+                        </div>
+                        <div class="col-12 col-md-6">
+                          <label
+                            for="emailAddress"
+                            class="d-block fw-semibold mb-2"
+                            >Email Address *</label
+                          >
+                          <input
+                            type="text"
+                            name="emailAddress"
+                            id="emailAddress"
+                            placeholder="john@company.com"
+                            class="w-100 py-3 rounded-4"
+                            required
+                          />
+                        </div>
+                        <div class="col-12 col-md-6">
+                          <label for="company" class="d-block fw-semibold mb-2"
+                            >Company</label
+                          >
+                          <input
+                            type="text"
+                            name="company"
+                            id="company"
+                            placeholder="Your Company Name"
+                            class="w-100 py-3 rounded-4"
+                          />
+                        </div>
+                        <div class="col-12">
+                          <label
+                            for="primaryInterest"
+                            class="d-block fw-semibold mb-2"
+                            >Primary Interest</label
+                          >
+                          <div class="position-relative">
+                            <select
+                              name="primaryInterest"
+                              id="primaryInterest"
+                              class="w-100 py-3 rounded-4"
+                            >
+                              <option value="no-choise" selected>
+                                Choose your focus area
+                              </option>
+                              <option value="web">
+                                Web Development & Design
+                              </option>
+                              <option value="mobile">
+                                Mobile App Development
+                              </option>
+                              <option value="cloud">
+                                Cloud & infrastructure
+                              </option>
+                              <option value="ai">AI & Machine Learning</option>
+                              <option value="digital">
+                                Digital Marketing & SEO
+                              </option>
+                              <option value="transformation">
+                                Complete Digital Transformation
+                              </option>
+                            </select>
+                          </div>
+                        </div>
+                        <div class="col-12">
+                          <label for="timeline" class="d-block fw-semibold mb-2"
+                            >Timeline</label
+                          >
+                          <div class="position-relative">
+                            <select
+                              name="timeline"
+                              id="timeline"
+                              class="w-100 py-3 rounded-4"
+                            >
+                              <option value="no-choise" selected>
+                                When do you want to start?
+                              </option>
+                              <option value="immediately">Immediately</option>
+                              <option value="oneMonths">Within 1 month</option>
+                              <option value="threeMonths">
+                                Within 3 months
+                              </option>
+                              <option value="sixMonths">Within 6 months</option>
+                              <option value="exploring">
+                                Just exploring options
+                              </option>
+                            </select>
+                          </div>
+                        </div>
+                        <div class="col-12">
+                          <label
+                            for="budgetRange"
+                            class="d-block fw-semibold mb-2"
+                            >Project Budget Range</label
+                          >
+                          <div class="container px-0">
+                            <div class="row g-3">
+                              <div class="budget col-12 col-md-4">
+                                <label class="position-relative w-100">
+                                  <input
+                                    type="radio"
+                                    name="budget"
+                                    value="25K-50K"
+                                  />
+                                  <div class="inner p-3 text-center">
+                                    <div class="fw-semibold">$25K - $50K</div>
+                                    <div class="text-secondary fs-6">
+                                      Growth
+                                    </div>
+                                  </div>
+                                </label>
+                              </div>
+                              <div class="budget col-12 col-md-4">
+                                <label class="position-relative w-100">
+                                  <input
+                                    type="radio"
+                                    name="budget"
+                                    value="25K-50K"
+                                  />
+                                  <div class="inner p-3 text-center">
+                                    <div class="fw-semibold">$50K - $100K</div>
+                                    <div class="text-secondary fs-6">Scale</div>
+                                  </div>
+                                </label>
+                              </div>
+                              <div class="budget col-12 col-md-4">
+                                <label class="position-relative w-100">
+                                  <input
+                                    type="radio"
+                                    name="budget"
+                                    value="25K-50K"
+                                  />
+                                  <div class="inner p-3 text-center">
+                                    <div class="fw-semibold">$100K+</div>
+                                    <div class="text-secondary fs-6">
+                                      Enterprise
+                                    </div>
+                                  </div>
+                                </label>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="col-12">
+                          <label for="tellUs" class="d-block fw-semibold mb-2"
+                            >Tell us about your project</label
+                          >
+                          <textarea
+                            rows="5"
+                            name="tellUs"
+                            id="tellUs"
+                            class="w-100 py-3 rounded-4 mb-4"
+                            placeholder="Describe your project goals, challenges, and what success looks like for you..."
+                          ></textarea>
+                        </div>
+                      </div>
+                    </div>
+                    <div
+                      class="d-flex align-items-center justify-content-between pt-3"
+                    >
+                      <label
+                        for="communication"
+                        class="check d-flex align-items-start gap-3 mb-4"
+                      >
+                        <input
+                          type="checkbox"
+                          name="communication"
+                          id="communication"
+                          class="checkbox mt-1 rounded-1"
+                        />
+                        <span class="fs-6 text-secondary"
+                          >I agree to receive communications and accept the
+                          <a href="#">Privacy Policy</a></span
+                        >
+                      </label>
+                    </div>
+                    <button
+                      type="submit"
+                      class="w-100 d-inline-block text-white fw-bold text-center rounded-4 border-0"
+                    >
+                      <span
+                        class="d-flex align-items-center justify-content-center"
+                        >Get My Free Consultation<i
+                          class="fa-solid fa-arrow-right ms-2"
+                        ></i
+                      ></span>
+                    </button>
+                  </form>
+                </div>
+                <div
+                  class="second col-12 col-lg-4 p-4 text-white position-relative overflow-hidden"
+                >
+                  <div class="test1 position-absolute"></div>
+                  <div class="test2 position-absolute rounded-circle"></div>
+                  <div class="test3 position-absolute rounded-circle"></div>
+                  <div class="position-relative p-3">
+                    <h4 class="fs-3 text-white fw-bold">Why Choose Clarity?</h4>
+                    <div class="d-flex flex-column demo mb-5">
+                      <div class="d-flex align-items-start column-gap-3">
+                        <div
+                          class="icon-bg rounded-3 d-flex align-items-center justify-content-center"
+                        >
+                          <i class="fa-solid fa-clock text-white"></i>
+                        </div>
+                        <div>
+                          <h5 class="fw-bold mb-2">24-Hour Response</h5>
+                          <p>
+                            Quick turnaround on all inquiries with detailed
+                            project analysis
+                          </p>
+                        </div>
+                      </div>
+                      <div class="d-flex align-items-start column-gap-3">
+                        <div
+                          class="icon-bg rounded-3 d-flex align-items-center justify-content-center"
+                        >
+                          <i class="fa-solid fa-shield-halved text-white"></i>
+                        </div>
+                        <div>
+                          <h5 class="fw-bold mb-2">100% Satisfaction</h5>
+                          <p>
+                            Money-back guarantee if you're not completely
+                            satisfied
+                          </p>
+                        </div>
+                      </div>
+                      <div class="d-flex align-items-start column-gap-3">
+                        <div
+                          class="icon-bg rounded-3 d-flex align-items-center justify-content-center"
+                        >
+                          <i class="fa-solid fa-users text-white"></i>
+                        </div>
+                        <div>
+                          <h5 class="fw-bold mb-2">Expert Team</h5>
+                          <p>
+                            150+ certified professionals with 8+ years
+                            experience
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="contacts">
+                      <h5 class="fw-semibold mb-3">Direct Contact</h5>
+                      <div>
+                        <div
+                          class="d-flex align-items-center column-gap-2 mb-3"
+                        >
+                          <i class="fa-solid fa-phone text-white"></i
+                          ><span>+1 (555) 123-4567</span>
+                        </div>
+                        <div
+                          class="d-flex align-items-center column-gap-2 mb-3"
+                        >
+                          <i class="fa-solid fa-envelope text-white"></i
+                          ><span>hello@clarity.com</span>
+                        </div>
+                        <div
+                          class="d-flex align-items-center column-gap-2 mb-3"
+                        >
+                          <i class="fa-solid fa-location-dot text-white"></i
+                          ><span>San Francisco, CA</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- End of Contact Section -->
+    <!-- Start of Footer Section -->
+    <section id="footer" class="bg-white">
+      <div class="container mx-auto px-5">
+        <!-- Main Footer -->
+        <div class="py-5">
+          <div class="container px-0">
+            <div class="row g-5 align-items-center">
+              <div class="col-12 col-md-6">
+                <div class="d-flex align-items-center mb-3 column-gap-2">
+                  <div
+                    class="icon-bg d-flex align-items-center justify-content-center"
+                  >
+                    <i class="fa-solid fa-cube text-white"></i>
+                  </div>
+                  <span class="fs-5 fw-bold">Clarity</span>
+                </div>
+                <p class="">
+                  Transforming businesses through innovative digital solutions
+                  and cutting-edge technology.
+                </p>
+              </div>
+              <div
+                class="col-12 col-md-6 d-flex align-items-center justify-content-start justify-content-md-end column-gap-3"
+              >
+                <a
+                  href="#"
+                  class="rounded-3 d-flex align-items-center justify-content-center"
+                  ><i class="fa-brands fa-linkedin"></i
+                ></a>
+                <a
+                  href="#"
+                  class="rounded-3 d-flex align-items-center justify-content-center"
+                  ><i class="fa-brands fa-twitter"></i
+                ></a>
+                <a
+                  href="#"
+                  class="rounded-3 d-flex align-items-center justify-content-center"
+                  ><i class="fa-brands fa-github"></i
+                ></a>
+                <a
+                  href="#"
+                  class="rounded-3 d-flex align-items-center justify-content-center"
+                  ><i class="fa-brands fa-dribbble"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Bottom Footer -->
+        <div class="bottom py-4">
+          <div class="d-flex flex-column align-items-center row-gap-1">
+            <p class="mb-0">© 2025 Clarity. All rights reserved.</p>
+            <div class="made d-flex align-items-center gap-1">
+              <span>Made with</span><i class="fa-solid fa-heart"></i
+              ><span>for amazing experiences</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- End of Footer Section -->
+    <script src="./js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

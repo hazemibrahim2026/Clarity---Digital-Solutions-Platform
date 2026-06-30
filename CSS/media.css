@@ -1,0 +1,123 @@
+@media screen and (min-width: 576px) {
+  #header button.sign {
+    width: 100%;
+  }
+  #header button.get {
+    width: 100%;
+  }
+  #services .container .row .card {
+    padding: 28px;
+  }
+  #services .headline h2 {
+    font-size: 26px;
+  }
+  #technology .headline h2 {
+    font-size: 26px;
+  }
+  #testimonials .headline h2 {
+    font-size: 26px;
+  }
+  #faq .headline h2 {
+    font-size: 26px;
+  }
+  #contact .headline h2 {
+    font-size: 42px;
+  }
+  #contact .headline p {
+    font-size: 20px;
+  }
+}
+@media screen and (min-width: 768px) {
+  #technology .demo2 {
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+  #technology a.nav-link {
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+}
+
+@media screen and (min-width: 992px) {
+  #header button.sign {
+    width: 100%;
+  }
+  #header button.get {
+    width: 100%;
+  }
+  #header .container {
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+  #hero .container {
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+  #hero .container .row .first {
+    padding-right: 64px;
+  }
+  #hero .container .row .first h1 {
+    font-size: 52.5px;
+  }
+  #hero .container .row .second {
+    transform: scale(1);
+  }
+  #services .container {
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+  #services .headline h2 {
+    font-size: 42px;
+  }
+  #technology .container {
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+  #technology .headline h2 {
+    font-size: 42px;
+  }
+  #faq .container {
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+
+  #testimonials .container {
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+  #contact .container {
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+  #contact .headline h2 {
+    font-size: 72px;
+    font-weight: 900;
+  }
+  #contact .form-container .second {
+    padding: 48px;
+  }
+  #footer .container {
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+}
+@media screen and (min-width: 1200px) {
+  #header button.sign {
+    width: fit-content;
+    border: solid 1px #ebe6e7;
+  }
+  #header button.get {
+    width: fit-content;
+  }
+
+  #hero .container .row .first button.start {
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+  #hero .container .row .first button.watch {
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+}
+@media screen and (min-width: 1400px) {
+}
